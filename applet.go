@@ -15,6 +15,8 @@ const (
 func onReady() {
 	logTrace.Println(localizer.MustLocalize(&i18n.LocalizeConfig{DefaultMessage: &i18n.Message{ID: "PreparingTray", Other: "Setting up menu..."}}))
 	systray.SetIcon(getIcon(iconPath, defaultIcon))
+	systray.SetTitle("matebook-applet")
+	systray.SetTooltip("Huawei Matebook Controls")
 
 	mKbdlightTimeout := systray.AddMenuItem("", "")
 	systray.AddSeparator()
