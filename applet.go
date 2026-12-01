@@ -9,7 +9,7 @@ import (
 )
 
 const (
-	defaultIcon = "assets/matebook-applet.svg"
+	defaultIcon = "assets/matebook-applet.png"
 )
 
 func onReady() {
